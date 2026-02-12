@@ -1,0 +1,11 @@
+[project]
+name = "lesson-3"
+version = "0.1.0"
+description = "MLP Video - Lesson 3 Bengio et al. 2003"
+requires-python = ">=3.13"
+dependencies = [
+    "manim>=0.19.2",
+    "manim-ml>=0.0.24",
+    "optuna>=4.7.0",
+    "torch>=2.10.0",
+]

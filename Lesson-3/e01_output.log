@@ -1,0 +1,44 @@
+[I 2026-02-08 01:09:39,148] A new study created in RDB with name: makemore_mlp_e01
+============================================================
+E01: Optuna hyperparameter search
+Target: beat validation loss of 2.2
+Running for 10 minutes
+============================================================
+   0%|          | 00:00/10:00                                0%|          | 01:39/10:00Best trial: 0. Best value: 2.05391:    0%|          | 01:39/10:00Best trial: 0. Best value: 2.05391:   17%|█▋        | 01:39/10:00                                                                 Best trial: 0. Best value: 2.05391:   17%|█▋        | 04:20/10:00Best trial: 0. Best value: 2.05391:   17%|█▋        | 04:20/10:00Best trial: 0. Best value: 2.05391:   43%|████▎     | 04:20/10:00                                                                 Best trial: 0. Best value: 2.05391:   43%|████▎     | 05:30/10:00Best trial: 2. Best value: 2.03646:   43%|████▎     | 05:30/10:00Best trial: 2. Best value: 2.03646:   55%|█████▌    | 05:30/10:00                                                                 Best trial: 2. Best value: 2.03646:   55%|█████▌    | 06:40/10:00Best trial: 2. Best value: 2.03646:   55%|█████▌    | 06:40/10:00Best trial: 2. Best value: 2.03646:   67%|██████▋   | 06:40/10:00                                                                 Best trial: 2. Best value: 2.03646:   67%|██████▋   | 11:22/10:00Best trial: 2. Best value: 2.03646:   67%|██████▋   | 11:22/10:00Best trial: 2. Best value: 2.03646:  100%|██████████| 11:22/10:00Best trial: 2. Best value: 2.03646:  100%|██████████| 11:22/10:00
+[I 2026-02-08 01:11:18,198] Trial 0 finished with value: 2.053910732269287 and parameters: {'block_size': 7, 'embed_dim': 13, 'hidden_size': 189, 'n_hidden_layers': 1, 'batch_size': 256, 'lr_start': 0.2917880930583431, 'lr_end': 0.005472997017667744, 'total_steps': 160000, 'lr_decay_frac': 0.39980492576803744, 'init_scale': 0.025403625587569017}. Best is trial 0 with value: 2.053910732269287.
+[I 2026-02-08 01:13:59,998] Trial 1 finished with value: 2.0850584506988525 and parameters: {'block_size': 5, 'embed_dim': 27, 'hidden_size': 268, 'n_hidden_layers': 1, 'batch_size': 256, 'lr_start': 0.7635420598255989, 'lr_end': 0.00016227148484797865, 'total_steps': 140000, 'lr_decay_frac': 0.4995169101523014, 'init_scale': 0.0756253756387593}. Best is trial 0 with value: 2.053910732269287.
+[I 2026-02-08 01:15:09,191] Trial 2 finished with value: 2.0364558696746826 and parameters: {'block_size': 4, 'embed_dim': 15, 'hidden_size': 489, 'n_hidden_layers': 1, 'batch_size': 64, 'lr_start': 0.27826775874152193, 'lr_end': 0.0001290533170241518, 'total_steps': 150000, 'lr_decay_frac': 0.6483078803337672, 'init_scale': 0.3123041070414586}. Best is trial 2 with value: 2.0364558696746826.
+[I 2026-02-08 01:16:19,206] Trial 3 finished with value: 2.0807297229766846 and parameters: {'block_size': 6, 'embed_dim': 8, 'hidden_size': 114, 'n_hidden_layers': 1, 'batch_size': 128, 'lr_start': 0.048031622580690166, 'lr_end': 0.005347068287405165, 'total_steps': 180000, 'lr_decay_frac': 0.44936840918505183, 'init_scale': 0.06635996279043949}. Best is trial 2 with value: 2.0364558696746826.
+[I 2026-02-08 01:21:01,697] Trial 4 finished with value: 2.1888718605041504 and parameters: {'block_size': 8, 'embed_dim': 4, 'hidden_size': 150, 'n_hidden_layers': 2, 'batch_size': 512, 'lr_start': 0.011899994740666806, 'lr_end': 0.04218935770352819, 'total_steps': 170000, 'lr_decay_frac': 0.32568214744015944, 'init_scale': 0.332170960023908}. Best is trial 2 with value: 2.0364558696746826.
+
+============================================================
+Search complete after 0.2 hours
+Total trials: 5
+Best validation loss: 2.0365
+
+Best hyperparameters:
+  block_size: 4
+  embed_dim: 15
+  hidden_size: 489
+  n_hidden_layers: 1
+  batch_size: 64
+  lr_start: 0.27826775874152193
+  lr_end: 0.0001290533170241518
+  total_steps: 150000
+  lr_decay_frac: 0.6483078803337672
+  init_scale: 0.3123041070414586
+  n_params: 43464
+  train_loss: 1.8931784629821777
+============================================================
+
+Top 5 trials:
+  #1: val_loss=2.0365, params={'block_size': 4, 'embed_dim': 15, 'hidden_size': 489, 'n_hidden_layers': 1, 'batch_size': 64, 'lr_start': 0.27826775874152193, 'lr_end': 0.0001290533170241518, 'total_steps': 150000, 'lr_decay_frac': 0.6483078803337672, 'init_scale': 0.3123041070414586}
+        n_params=43464, train_loss=1.8932
+  #2: val_loss=2.0539, params={'block_size': 7, 'embed_dim': 13, 'hidden_size': 189, 'n_hidden_layers': 1, 'batch_size': 256, 'lr_start': 0.2917880930583431, 'lr_end': 0.005472997017667744, 'total_steps': 160000, 'lr_decay_frac': 0.39980492576803744, 'init_scale': 0.025403625587569017}
+        n_params=22869, train_loss=1.8245
+  #3: val_loss=2.0807, params={'block_size': 6, 'embed_dim': 8, 'hidden_size': 114, 'n_hidden_layers': 1, 'batch_size': 128, 'lr_start': 0.048031622580690166, 'lr_end': 0.005347068287405165, 'total_steps': 180000, 'lr_decay_frac': 0.44936840918505183, 'init_scale': 0.06635996279043949}
+        n_params=8907, train_loss=2.0323
+  #4: val_loss=2.0851, params={'block_size': 5, 'embed_dim': 27, 'hidden_size': 268, 'n_hidden_layers': 1, 'batch_size': 256, 'lr_start': 0.7635420598255989, 'lr_end': 0.00016227148484797865, 'total_steps': 140000, 'lr_decay_frac': 0.4995169101523014, 'init_scale': 0.0756253756387593}
+        n_params=44440, train_loss=1.7685
+  #5: val_loss=2.1889, params={'block_size': 8, 'embed_dim': 4, 'hidden_size': 150, 'n_hidden_layers': 2, 'batch_size': 512, 'lr_start': 0.011899994740666806, 'lr_end': 0.04218935770352819, 'total_steps': 170000, 'lr_decay_frac': 0.32568214744015944, 'init_scale': 0.332170960023908}
+        n_params=31785, train_loss=2.1766
